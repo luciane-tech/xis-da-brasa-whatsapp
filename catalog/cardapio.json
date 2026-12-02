@@ -1,0 +1,166 @@
+{
+  "name": "Xis da Brasa",
+  "whatsapp": "",
+  "address": "",
+  "social": "",
+  "timezone": "America/Sao_Paulo",
+  "hours": [
+    {
+      "day": 2,
+      "start": "18:00",
+      "end": "23:00"
+    },
+    {
+      "day": 3,
+      "start": "18:00",
+      "end": "23:00"
+    },
+    {
+      "day": 4,
+      "start": "18:00",
+      "end": "23:00"
+    },
+    {
+      "day": 5,
+      "start": "18:00",
+      "end": "23:00"
+    },
+    {
+      "day": 6,
+      "start": "18:00",
+      "end": "23:00"
+    },
+    {
+      "day": 0,
+      "start": "18:00",
+      "end": "23:00"
+    }
+  ],
+  "delivery": true,
+  "pickup": true,
+  "cityRequired": false,
+  "scheduled": false,
+  "payments": [
+    "Pix",
+    "Dinheiro",
+    "Cartão de débito",
+    "Cartão de crédito"
+  ],
+  "fees": [
+    {
+      "district": "Vila da Brasa",
+      "cents": 500
+    }
+  ],
+  "categories": [
+    "Xis tradicionais",
+    "Xis especiais",
+    "Porções",
+    "Bebidas"
+  ],
+  "products": [
+    {
+      "id": "salada",
+      "category": "Xis tradicionais",
+      "name": "Xis Salada",
+      "description": "Hambúrguer, queijo, alface, tomate, milho, ervilha e maionese.",
+      "cents": 2490,
+      "image": "/salada.webp",
+      "extras": [
+        {
+          "id": "ovo",
+          "name": "Ovo",
+          "cents": 250
+        },
+        {
+          "id": "queijo",
+          "name": "Queijo",
+          "cents": 300
+        },
+        {
+          "id": "bacon",
+          "name": "Bacon",
+          "cents": 500
+        }
+      ],
+      "active": true,
+      "soldOut": false
+    },
+    {
+      "id": "bacon",
+      "category": "Xis tradicionais",
+      "name": "Xis Bacon",
+      "description": "Hambúrguer, queijo, bacon, alface, tomate e maionese.",
+      "cents": 2990,
+      "image": "/bacon.webp",
+      "extras": [
+        {
+          "id": "ovo",
+          "name": "Ovo",
+          "cents": 250
+        },
+        {
+          "id": "queijo",
+          "name": "Queijo",
+          "cents": 300
+        },
+        {
+          "id": "bacon",
+          "name": "Bacon",
+          "cents": 500
+        }
+      ],
+      "active": true,
+      "soldOut": false
+    },
+    {
+      "id": "brasa",
+      "category": "Xis especiais",
+      "name": "Xis da Brasa",
+      "description": "Dois hambúrgueres, queijo, bacon, cebola caramelizada e maionese defumada.",
+      "cents": 3690,
+      "image": "/brasa.webp",
+      "extras": [
+        {
+          "id": "ovo",
+          "name": "Ovo",
+          "cents": 250
+        },
+        {
+          "id": "queijo",
+          "name": "Queijo",
+          "cents": 300
+        },
+        {
+          "id": "bacon",
+          "name": "Bacon",
+          "cents": 500
+        }
+      ],
+      "active": true,
+      "soldOut": false
+    },
+    {
+      "id": "batata",
+      "category": "Porções",
+      "name": "Batata frita",
+      "description": "Porção de 300 g.",
+      "cents": 1990,
+      "image": "/batata.webp",
+      "extras": [],
+      "active": true,
+      "soldOut": false
+    },
+    {
+      "id": "refri",
+      "category": "Bebidas",
+      "name": "Refrigerante em lata",
+      "description": "Lata de 350 ml.",
+      "cents": 600,
+      "image": "/refri.webp",
+      "extras": [],
+      "active": true,
+      "soldOut": false
+    }
+  ]
+}
