@@ -195,7 +195,7 @@ export default function Storefront({ catalog }: { catalog: Catalog }) {
       <section className="contact-section" id="contato"><div className="shell contact-grid">
         <div><div className="eyebrow"><MapPin size={16} /> CONTATO</div><h2>Encontre a lancheria</h2><p><Clock size={17} /> {hours}</p>
           {catalog.address && <p><MapPin size={17} /> {catalog.address}</p>}
-          {catalog.whatsapp && <p><MessageCircle size={17} /> <a href={'tel:+' + catalog.whatsapp}>+{catalog.whatsapp}</a></p>}
+          {catalog.whatsapp && <p><MessageCircle size={17} /> <a href={'tel:+' + catalog.whatsapp}>{catalog.whatsapp.replace(/^55(\d{2})(\d{4,5})(\d{4})$/, '($1) $2-$3')}</a></p>}
           <div className="contact-actions">
           {catalog.address && <a className="btn secondary" target="_blank" rel="noreferrer" href={'https://www.google.com/maps/dir/?api=1&destination=' + address}>Como chegar</a>}
           {catalog.whatsapp && <a className="btn secondary" target="_blank" rel="noreferrer" href={whatsappUrl(catalog.whatsapp)}>Conversar no WhatsApp</a>}
