@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35744944/README.md)
 # Xis da Brasa · Cardápio com pedidos pelo WhatsApp
 
 Versão estática do cardápio para Cloudflare Pages. O cliente monta o carrinho, informa os dados de entrega ou retirada e revisa a mensagem. Ao tocar em **Abrir pedido no WhatsApp**, a loja abre uma conversa com a mensagem preenchida. O cliente toca em enviar no WhatsApp e a equipe confirma por lá.
