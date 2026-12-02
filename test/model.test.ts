@@ -7,7 +7,7 @@ import { cartSchema, catalogSchema, checkDelivery, checkPayment, checkSchedule, 
 const line = { key: crypto.randomUUID(), productId: 'bacon', quantity: 2, extras: ['ovo', 'bacon'], note: 'Sem cebola' }
 const customer = customerSchema.parse({
   name: 'Maria Silva', phone: '(55) 99999-9999', note: 'Ligar ao chegar', mode: 'delivery', street: 'Rua Modelo',
-  number: '10', district: 'Vila da Brasa', city: '', reference: 'Praça', complement: 'Casa', payment: 'Dinheiro', change: 10000, schedule: ''
+  number: '10', district: 'Centro', city: '', reference: 'Praça', complement: 'Casa', payment: 'Dinheiro', change: 10000, schedule: ''
 })
 test('valida catálogo e reidrata carrinho sem aceitar quantidades inválidas', () => {
   assert.ok(catalogSchema.safeParse(demo).success)

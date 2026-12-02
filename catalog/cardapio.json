@@ -48,8 +48,20 @@
   ],
   "fees": [
     {
-      "district": "Vila da Brasa",
+      "district": "Centro",
       "cents": 500
+    },
+    {
+      "district": "Bairro Alto",
+      "cents": 700
+    },
+    {
+      "district": "Vila Nova",
+      "cents": 800
+    },
+    {
+      "district": "Jardim das Flores",
+      "cents": 900
     }
   ],
   "categories": [
@@ -114,12 +126,67 @@
       "soldOut": false
     },
     {
+      "id": "frango",
+      "category": "Xis tradicionais",
+      "name": "Xis Frango",
+      "description": "Filé de frango grelhado, queijo, alface, tomate, milho e maionese.",
+      "cents": 2790,
+      "image": "",
+      "extras": [
+        {
+          "id": "ovo",
+          "name": "Ovo",
+          "cents": 250
+        },
+        {
+          "id": "queijo",
+          "name": "Queijo",
+          "cents": 300
+        },
+        {
+          "id": "bacon",
+          "name": "Bacon",
+          "cents": 500
+        }
+      ],
+      "active": true,
+      "soldOut": false
+    },
+    {
       "id": "brasa",
       "category": "Xis especiais",
       "name": "Xis da Brasa",
       "description": "Dois hambúrgueres, queijo, bacon, cebola caramelizada e maionese defumada.",
-      "cents": 3690,
+      "cents": 3290,
       "image": "/brasa.webp",
+      "extras": [
+        {
+          "id": "ovo",
+          "name": "Ovo",
+          "cents": 250
+        },
+        {
+          "id": "queijo",
+          "name": "Queijo",
+          "cents": 300
+        },
+        {
+          "id": "bacon",
+          "name": "Bacon",
+          "cents": 500
+        }
+      ],
+      "active": true,
+      "soldOut": false,
+      "regularCents": 3690
+    },
+    {
+      "id": "calabresa",
+      "category": "Xis especiais",
+      "name": "Xis Calabresa",
+      "description": "Hambúrguer, calabresa acebolada, queijo, alface, tomate e maionese.",
+      "cents": 3190,
+      "image": "",
       "extras": [
         {
           "id": "ovo",
